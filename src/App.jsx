@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import soztechLogo from './assets/soztech-logo.webp';
 import './index.css';
 
 // URL del Web App de Google Apps Script (Principal).
@@ -176,7 +177,10 @@ function App() {
       </div>
 
       <footer className="footer">
-        Desarrollado por <a href="https://sozasystems.vercel.app/" target="_blank" rel="noopener noreferrer">Soza Systems</a>
+        <span>Desarrollado por</span>
+        <a href="https://soztech.com.ar/" target="_blank" rel="noopener noreferrer" aria-label="SozTech (abre en una nueva pestaña)">
+          <img src={soztechLogo} alt="SozTech" />
+        </a>
       </footer>
     </div>
   );
